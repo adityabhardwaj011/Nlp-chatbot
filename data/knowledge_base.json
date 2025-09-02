@@ -1,0 +1,102 @@
+[
+  {
+    "id": "track_order",
+    "question": "Where is my order?",
+    "answer": "To track your order, please go to the 'Order History' section in your account. You will find the tracking information next to your recent order."
+  },
+  {
+    "id": "return_policy",
+    "question": "What is your return policy?",
+    "answer": "We accept returns within 30 days of purchase. The item must be in its original condition with all tags attached. Please visit our 'Returns' page for more details."
+  },
+  {
+    "id": "shipping_options",
+    "question": "What are your shipping options?",
+    "answer": "We offer standard shipping (3-5 business days), express shipping (1-2 business days), and next-day shipping. Shipping costs vary based on the option selected."
+  },
+  {
+    "id": "change_shipping_address",
+    "question": "Can I change my shipping address?",
+    "answer": "If your order has not yet shipped, you can change the shipping address in your 'Order History'. If the order has already shipped, we are unable to change the address."
+  },
+  {
+    "id": "cancel_order",
+    "question": "How can I cancel my order?",
+    "answer": "You can cancel your order within one hour of placing it. Go to your 'Order History' and select the 'Cancel Order' option."
+  },
+  {
+    "id": "payment_methods",
+    "question": "What payment methods do you accept?",
+    "answer": "We accept all major credit cards (Visa, MasterCard, American Express), PayPal, and Apple Pay."
+  },
+  {
+    "id": "out_of_stock",
+    "question": "The item I want is out of stock. When will it be available again?",
+    "answer": "We are constantly restocking our popular items. You can sign up for 'Back in Stock' notifications on the product page to be alerted when the item becomes available."
+  },
+  {
+    "id": "size_guide",
+    "question": "Do you have a size guide?",
+    "answer": "Yes, you can find a link to our size guide on every product page. It provides detailed measurements to help you find the perfect fit."
+  },
+  {
+    "id": "contact_support",
+    "question": "How can I contact customer support?",
+    "answer": "You can reach our customer support team via email at support@example.com, by phone at 1-800-555-1234, or through our live chat feature on the website."
+  },
+  {
+    "id": "discount_code",
+    "question": "My discount code is not working.",
+    "answer": "Please ensure that the discount code is entered correctly and has not expired. Some codes are for one-time use or have specific terms and conditions. If you continue to have issues, please contact customer support."
+  },
+  {
+    "id": "international_shipping",
+    "question": "Do you ship internationally?",
+    "answer": "Yes, we ship to over 50 countries. International shipping rates and times vary by destination. Please see our 'International Shipping' page for more information."
+  },
+  {
+    "id": "gift_wrapping",
+    "question": "Do you offer gift wrapping?",
+    "answer": "Yes, we offer gift wrapping for a small additional fee. You can select the gift wrapping option at checkout."
+  },
+  {
+    "id": "product_availability_store",
+    "question": "Can I check if a product is available in a physical store?",
+    "answer": "Yes, on the product page, you can use the 'Find in Store' feature to check for availability at a store near you."
+  },
+  {
+    "id": "forgot_password",
+    "question": "I forgot my password. How can I reset it?",
+    "answer": "You can reset your password by clicking on the 'Forgot Password' link on the login page. We will send you an email with instructions on how to create a new password."
+  },
+  {
+    "id": "order_confirmation_email",
+    "question": "I haven't received my order confirmation email.",
+    "answer": "Please check your spam or junk folder. If you still can't find it, please contact our customer support team, and they will be happy to assist you."
+  },
+  {
+    "id": "product_care",
+    "question": "How should I care for my new product?",
+    "answer": "Care instructions can be found on the product page under the 'Details' section and also on the product's label."
+  },
+  {
+    "id": "loyalty_program",
+    "question": "Do you have a loyalty program?",
+    "answer": "Yes, we do! You can learn more about our loyalty program and sign up on our 'Rewards' page to start earning points on your purchases."
+  },
+  {
+    "id": "price_match",
+    "question": "Do you offer price matching?",
+    "answer": "We do not offer price matching at this time. We strive to offer competitive pricing on all our products."
+  },
+  {
+    "id": "bulk_orders",
+    "question": "Can I place a bulk order?",
+    "answer": "For information on bulk orders, please contact our corporate sales team at corporate@example.com."
+  },
+  {
+    "id": "product_reviews",
+    "question": "How can I leave a product review?",
+    "answer": "After your purchase, you will receive an email with a link to review the products you bought. You can also go to the product page and click on 'Write a Review'."
+  }
+]
